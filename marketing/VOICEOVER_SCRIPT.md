@@ -6,8 +6,8 @@
 ---
 
 ## Scene 1 — Opening (`00:00 – 00:07.6`)
-- **Cue `00:00.3` (`6.77s`)**:
-  "Meet LEARNVERSE — an AI-powered learning environment designed to make learning more interactive and engaging."
+- **Cue `00:00.3` (`LURN-vurs` two-syllable pronunciation via Title Case `Learnverse`)**:
+  "Meet Learnverse — an AI-powered learning environment designed to make learning more interactive and engaging."
 
 ## Scene 2 — AI Tutor & Knowledge Space (`00:07.6 – 00:20.6`)
 - **Cue `00:07.9` (`7.54s`)**:
@@ -28,5 +28,5 @@
   Brief subtle playback excerpt from *How a Turbofan Jet Engine Works* followed by My Learning Library overview.
 
 ## Scene 5 — Closing (`01:09.8 – 01:19.8`)
-- **Cue `01:10.1` (`8.81s`)**:
-  "LEARNVERSE brings AI tutoring, interactive simulations, and visual learning together in one platform. LEARNVERSE. Learn beyond boundaries."
+- **Cue `01:10.1` (`LURN-vurs` two-syllable pronunciation via Title Case `Learnverse`)**:
+  "Learnverse brings AI tutoring, interactive simulations, and visual learning together in one platform. Learnverse. Learn beyond boundaries."

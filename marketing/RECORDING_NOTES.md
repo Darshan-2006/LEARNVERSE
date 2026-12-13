@@ -21,6 +21,7 @@
 
 ## Voice Narration
 - **Engine**: Local `edge-tts` (`en-US-AndrewNeural`, +2% speech rate, 0 paid API credits used).
+- **Pronunciation**: Uses Title-Case `"Learnverse"` in the TTS text input so every spoken brand mention resolves cleanly to two syllables (`LURN-vurs`), while retaining `LEARNVERSE` on screen.
 - **Synchronization**: Every narration segment was individually synthesized, measured via `FFmpeg`, delayed (`adelay`) to its exact visual chapter onset, and mixed cleanly with EBU R128 loudness normalization.
 
 ## Honest Production Notes

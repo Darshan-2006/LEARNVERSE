@@ -1,0 +1,14 @@
+{
+  "name": "learnverse",
+  "version": "0.1.0",
+  "private": true,
+  "description": "LEARNVERSE — Multimodal Interactive AI Education OS",
+  "scripts": {
+    "dev": "python scripts/dev.py",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "lint": "npm --prefix frontend run lint",
+    "typecheck": "npm --prefix frontend run typecheck",
+    "test:frontend": "npm --prefix frontend run test"
+  }
+}

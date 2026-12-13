@@ -1,0 +1,89 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  :root {
+    --lv-bg: #f9f8f5;
+    --lv-surface: #ffffff;
+    --lv-surface-muted: #f2f0ea;
+    --lv-surface-glass: rgba(255, 255, 255, 0.78);
+    --lv-ink: #0f172a;
+    --lv-ink-muted: #475569;
+    --lv-ink-subtle: #64748b;
+    --lv-border: rgba(15, 23, 42, 0.09);
+    --lv-border-strong: rgba(15, 23, 42, 0.16);
+    --lv-accent: #2563eb;
+    --lv-accent-soft: rgba(37, 99, 235, 0.1);
+    --lv-cyan: #0891b2;
+    --lv-success: #059669;
+    --lv-warning: #d97706;
+    --lv-danger: #dc2626;
+    --font-display: "Fraunces", Georgia, serif;
+    --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  .dark {
+    --lv-bg: #080c14;
+    --lv-surface: #101726;
+    --lv-surface-muted: #161f33;
+    --lv-surface-glass: rgba(16, 23, 38, 0.8);
+    --lv-ink: #f8fafc;
+    --lv-ink-muted: #cbd5e1;
+    --lv-ink-subtle: #94a3b8;
+    --lv-border: rgba(248, 250, 252, 0.09);
+    --lv-border-strong: rgba(248, 250, 252, 0.18);
+    --lv-accent: #3b82f6;
+    --lv-accent-soft: rgba(59, 130, 246, 0.16);
+    --lv-cyan: #22d3ee;
+    --lv-success: #10b981;
+    --lv-warning: #f59e0b;
+    --lv-danger: #ef4444;
+  }
+
+  html,
+  body {
+    background-color: var(--lv-bg);
+    color: var(--lv-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+.lv-surface {
+  background-color: var(--lv-surface);
+  border: 1px solid var(--lv-border);
+}
+
+.lv-surface-muted {
+  background-color: var(--lv-surface-muted);
+  border: 1px solid var(--lv-border);
+}
+
+.lv-glass {
+  background-color: var(--lv-surface-glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--lv-border);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
